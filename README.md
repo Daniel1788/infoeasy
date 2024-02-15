@@ -1,3 +1,4 @@
-# Invata mai eficient
+# WinMath
+## Invata matematica pentru bac
 
 
