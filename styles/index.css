@@ -1,0 +1,127 @@
+:root{
+    --background: #FEFAE0;
+    --accent1: #c27939;
+    --accent2: #708D81;
+    --text : #191919;
+    /* ------------------*/
+    --lightorange: #DDA15E;
+    --orange: #C27939;
+    --darkorange: #BC6C25;
+    --darkgreen: #212D14;
+    --green: #283618;
+    --lightgreen: #93987C;
+    --white: #FEFAE0;
+    margin: -10px;
+}
+
+body[data-theme='dark'] {
+    --background: #191919;
+    --text: #FEFAE0;
+    --accent1: #DDA15E;
+    --accent2: #708D81;
+}
+
+body{
+    margin-right: 0px;
+    transition: margin-right .5s;
+    padding: 0px;
+    background-color: var(--background);
+}
+
+#first{
+    min-height: 60em;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+#button {
+    align-self: flex-end;
+    color: var(--green);
+    background-color: transparent;
+    background-repeat: no-repeat;
+    border: none;
+    cursor: pointer;
+    overflow: hidden;
+    outline: none;
+    margin-top: 2%;
+    margin-right: 2%;
+    margin-bottom: 2%;
+    height: 25px;
+}
+
+#theme-toggle { 
+    color: var(--white);
+    font-size: 110%;
+    background-color: transparent;
+    background-repeat: no-repeat;
+    border: none;
+    cursor: pointer;
+    overflow: hidden;
+    outline: none;
+    margin-top: 2%;
+    margin-bottom: 2%;
+    height: 50px;
+    position: absolute;
+    bottom: 90px;
+    left: 25px;
+    margin-right: 50px;
+    transition: 0.3s;
+}
+
+
+#sidebar {
+    height: 100%;
+    width: 0    ;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    right: 0;
+    background-color: var(--green);
+    overflow-x: hidden;
+    transition: 0.5s;
+    padding-top: 60px;
+}
+
+#sidebar #closebtn {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    font-size: 36px;
+    margin-left: 50px;
+}
+
+@media screen and (max-height: 450px) {
+    .sidebar {padding-top: 15px;}
+    .sidebar a {font-size: 18px;}
+}
+
+#sidebar a{
+    padding: 8px 8px 8px 32px;
+    text-decoration: none;
+    font-size: 25px;
+    color: var(--white);
+    display: block;
+    transition: 0.3s;
+}
+  
+#sidebar a:hover {
+    color: var(--lightgreen);
+}
+
+#titlutext {  
+    color: var(--text);
+}
+
+#subtitlutext{
+    color: var(--text);
+}
+#accent2{
+    color: var(--accent2);
+}
+
+#accent1{
+    color: var(--accent1);
+}
