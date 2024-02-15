@@ -1,4 +1,4 @@
-# WinMath
-## Invata matematica pentru bac
+# InfoWin
+### Invata matematica pentru bac
 
 
