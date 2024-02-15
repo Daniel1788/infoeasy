@@ -1,4 +1,4 @@
 # InfoWin
-### Invata matematica pentru bac
+### Invata informatica mai usor
 
 
