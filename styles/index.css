@@ -1,8 +1,9 @@
 :root{
     --background: #FEFAE0;
     --accent1: #c27939;
-    --accent2: #708D81;
+    --accent2: #DC4D30;
     --text : #191919;
+    --button: #283618;
     /* ------------------*/
     --lightorange: #DDA15E;
     --orange: #C27939;
@@ -15,10 +16,11 @@
 }
 
 body[data-theme='dark'] {
+    --button: #93987C;
     --background: #191919;
     --text: #FEFAE0;
     --accent1: #DDA15E;
-    --accent2: #708D81;
+    --accent2: #DC4D30;
 }
 
 body{
@@ -39,7 +41,7 @@ body{
 
 #button {
     align-self: flex-end;
-    color: var(--green);
+    color: var(--button);
     background-color: transparent;
     background-repeat: no-repeat;
     border: none;
@@ -113,6 +115,7 @@ body{
 
 #titlutext {  
     color: var(--text);
+    font-size: 500%;
 }
 
 #subtitlutext{
