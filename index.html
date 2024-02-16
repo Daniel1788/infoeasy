@@ -12,6 +12,7 @@
         <meta name="theme-color" content="#851818" >
         <script src="script.js"></script>
         <script src="https://kit.fontawesome.com/e4ebf5b763.js" crossorigin="anonymous"></script>
+        <script type="text/javascript" src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
 
 
     </head>
@@ -24,7 +25,8 @@
             
             <div id="sidebar">
                 <a href="javascript:void(0)" id="closebtn" onclick="closeNav()">×</a>
-                <a href="login.html"><i class="fa-solid fa-user" style="padding-right: 10px;"></i>Connect</a>
+                <a href="javascript:void(0)" onclick="netlifyIdentity.open('signup');">Signup</a>
+                <a href="javascript:void(0)" onclick="netlifyIdentity.open('login');">Login</a>
                 
                 <button id="theme-toggle" >
                     <i class="fa-solid fa-palette fa-2xl"></i>
@@ -39,44 +41,12 @@
                
             </div>
             <div id="logindiv">
-                <a href="login.html" id="loginbtn"><i class="fa-solid fa-user fa-lg" style="padding-right: 10px;"></i>Connect</a>
+                <a href="javascript:void(0)" onclick="netlifyIdentity.open('signup');" id="loginbtn">Signup</a>
+                <a href="javascript:void(0)" onclick="netlifyIdentity.open('login');" id="loginbtn">Login</a>
             </div>
         </div>
 
-        <!--    --------------------------------------------------------------------------------------------------    
         
-        <div class='section'>
-            <form id='sign-up'>
-                <h3>Sign Up</h3>
-                <label>Email</label><input type='email' name='email' />
-                <label>Password</label><input type='password' name='password' />
-                <input type='submit'>
-            </form>
-        </div>
-        <div class='section'>
-            <form id='log-in'>
-                <h3>Log In</h3>
-                <label>Email</label><input type='email' name='email' />
-                <label>Password</label><input type='password' name='password' />
-                <input type='submit'>
-            </form>
-        </div>
-        <div class='section'>
-            <form id='validate'>
-                <h3>Access Token</h3>
-                <input readonly=readonly type='text' id='access-token' /> <small>Default expiry is 60 minutes</small>
-                <h3>Refresh Token</h3>
-                <input readonly=readonly type='text' id='refresh-token' /> <small>Supabase-js will use this to automatically fetch a new accessToken for you every 60 mins whilst the client is running</small> 
-            </form>
-        </div>
-        <div class='section'>
-            <h3>Fetch User Details</h3>
-            <button id='user-button'>Fetch</button>
-        </div>
-        <div class='section'>
-            <h3>Logout</h3>
-            <button id='logout-button'>Logout</button>
-        </div>
- -->
+ 
     </body>
 </html> 

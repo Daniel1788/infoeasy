@@ -119,6 +119,11 @@ body{
 }
   
 #logindiv{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    
     margin-top: 5%;
     height: 45px;
 }
