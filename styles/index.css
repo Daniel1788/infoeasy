@@ -1,5 +1,5 @@
 :root{
-    --background: #FEFAE0;
+    --background: #f7f7f7;
     --accent1: #c27939;
     --accent2: #DC4D30;
     --text : #191919;
@@ -108,7 +108,21 @@ body{
     display: block;
     transition: 0.3s;
 }
+
+#loginbtn{
+    padding: 8px 8px 8px 8px;
+    text-decoration: none;
+    font-size: 25px;
+    color: var(--accent2);
+    display: block;
+    transition: 0.3s;
+}
   
+#logindiv{
+    margin-top: 5%;
+    height: 45px;
+}
+
 #sidebar a:hover {
     color: var(--lightgreen);
 }
