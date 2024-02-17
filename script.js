@@ -1,31 +1,12 @@
 window.onload = function screenFunction() {
-        if (screen.width < 560) {
+        if (screen.width < 600) {
             document.getElementById("titlutext").style.fontSize = "350%";
             document.getElementById("subtitlutext").style.fontSize = "150%";
+            document.getElementById("nav").style.flexDirection = "column";
+            document.getElementById("theme-toggle").style.marginLeft = "0";
+
         }
    }
-    
-    function openNav() {
-        document.getElementById("sidebar").style.width = "250px";
-        document.getElementById("body").style.marginRight = "250px";
-        document.getElementById("button").style.color = "var(--background)";
-        if (screen.width < 560) {
-            document.getElementById("titlutext").style.fontSize = "250%";
-            document.getElementById("subtitlutext").style.fontSize = "60%";
-        } 
-    }
-      
-      function closeNav() {
-        document.getElementById("sidebar").style.width = "0";
-        document.getElementById("body").style.marginRight = "0";
-        document.getElementById("button").style.color = "var(--button)";
-        if (screen.width < 560) {
-            document.getElementById("titlutext").style.fontSize = "350%";
-            document.getElementById("subtitlutext").style.fontSize = "150%";
-        }
-    
-      }
-
 
 document.addEventListener('DOMContentLoaded', () => {
 

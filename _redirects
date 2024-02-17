@@ -1,1 +1,2 @@
-/index.html /app.html
+/admin.html * /index.html/:splat 200! Role=admin
+/admin.html /index.html 404
