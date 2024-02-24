@@ -1,3 +1,7 @@
+@import url(
+"https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+ 
+
 :root{
     --background: #f7f7f7;
     --bckinv: #191919;
@@ -26,14 +30,14 @@ body[data-theme='dark'] {
 }
 
 body{
-    margin-right: 0px;
+    margin: 0px;
     transition: margin-right .5s;
     padding: 0px;
     background-color: var(--background);
 }
 
 #first{
-    min-height: 60em;
+    min-height: 40em;
     display: flex;
     flex-direction: column;
     flex-wrap: wrap;
@@ -53,33 +57,40 @@ body{
     outline: none;
     margin-top: 0;
     height: 25px;
+    align-self: center;
+    transition: 0.3s;
+    
+}
+
+#themediv{
     align-self: flex-end;
-    margin-left: 60%;
-    transition: 0.3s;
-}
-
-#loginbtn{
-    padding: 8px 8px 8px 8px;
-    text-decoration: none;
-    font-size: 25px;
-    color: var(--accent2);
-    display: block;
-    transition: 0.3s;
-}
-  
-#logindiv{
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: center;
-
-    margin-top: 5%;
-    height: 45px;
+    padding: 12px 14px;
+    padding-left: 55%;
 }
 
 #titlutext {  
     color: var(--text);
-    font-size: 500%;
+    font-size: 550%;
+}
+
+.titlu{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.titlu_text{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+#svgimg, #svgimg1{
+    width: 25%;
 }
 
 #subtitlutext{
@@ -100,31 +111,48 @@ body{
     border-radius: 30px;
     margin-top: 10px;
 }
-#nav{
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    align-content: center;
+
+#navbardiv {
+    background-color: rgb(120, 0, 0);
+    border-radius: 30px;
+    width: 50%; /* Half of the screen width */
     overflow: hidden;
-    flex-direction: row;
-    width: 100%;
-    height: 2.5em;
-  }
-  nav ul{
-    margin-right: 0px;
-    width: 100%;
-  }
-  nav li{
-    list-style-type: none;
-    display: inline-block;
-    transition: 0.7s all;
-  }
-  nav li:hover{
-    color: var(--white);
-  }
-  nav li a{
+    margin-top: 15px;
+    margin-bottom: 10em;
+  /*  margin: 10px auto; /* Center the navbar */
+    display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	justify-content: center;
+	align-items: center;
+	align-content: center;
+}
+
+#navbardiv a {
+    color: #f2f2f2;
+    text-align: center;
+    padding: 12px 14px;
     text-decoration: none;
-    color: var(--white);
-    padding: 30px;
-  }
+}
+
+#navbardiv a:hover {
+    background-color: #ddd;
+    color: black;
+}
+
+@media screen and (max-width: 1420px) {
+    #navbardiv {
+        width: 90%;
+        /* Full width on smaller screens */
+    }
+
+
+}
+    #button{
+    width: 5em;
+    border-radius: 50px;
+    font-size: 22px;
+    border: none;
+    cursor: pointer;
+    color: #191919;
+    }

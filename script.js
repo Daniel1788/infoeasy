@@ -1,10 +1,12 @@
 window.onload = function screenFunction() {
-        if (screen.width < 600) {
+        if (screen.width < 780) {
             document.getElementById("titlutext").style.fontSize = "350%";
             document.getElementById("subtitlutext").style.fontSize = "150%";
-            document.getElementById("nav").style.flexDirection = "column";
+            document.getElementById("themediv").style.paddingLeft = "0";
             document.getElementById("theme-toggle").style.marginLeft = "0";
-
+            document.getElementById("svgimg").style.width = "50vw"
+            document.getElementById("svgimg1").style.width = "50vw"
+            document.getElementById("navbardiv").style.marginBottom = "4vh"
         }
    }
 
