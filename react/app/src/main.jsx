@@ -1,16 +1,23 @@
-import React from 'react'
-import ReactDOM from 'react-dom/client'
+import React from 'react';
+import { createRoot } from 'react-dom/client';
+import { Auth0Provider } from '@auth0/auth0-react';
+import App from './App';
 import './index.css'
-// import '@fontsource/inter';
-import App from './App.jsx';
 
+const root = createRoot(document.getElementById('root'));
 
-ReactDOM.createRoot(document.getElementById('root')).render(
+root.render(
   <React.StrictMode>
-      <main>
-        <div className='w-full bg-white h-screen'>
-          <App />
-        </div>
-      </main>
+    <Auth0Provider
+      domain="dev-kfcf8jp2rj8leikr.eu.auth0.com"
+      clientId="V3g1X9TOmewst3ODsUpzn4sct8vZVvnJ"
+      authorizationParams={{
+        redirect_uri: window.location.origin
+      }}
+    >
+    <div className='w-full bg-white h-screen'>
+      <App />
+    </div>
+    </Auth0Provider>
   </React.StrictMode>
-)
+);

@@ -1,6 +1,6 @@
+import Avatar from "./Avatar.jsx";
 import {Logo} from "./Logo.jsx";
 import Navmenu from "./Navmenu.jsx";
-import Avatar from '@mui/joy/Avatar';
 
 
 export default function Navbar() {
@@ -11,10 +11,8 @@ export default function Navbar() {
         <div>
         <Navmenu ></Navmenu>
         </div>
-        <a href="#"><Logo color="white"></Logo></a>
-          <div className="flex justify-center content-center">
-            <Avatar className="text-white" variant="soft">D</Avatar>
-          </div>
+        <a href="/"><Logo color="white"></Logo></a>
+        <Avatar/>
         </div>
     </>
   );

@@ -1,5 +1,4 @@
 import Tabs from "../components/Tabs";
-import Footer from "../components/Footer";
 
 function Home() {
     return (
@@ -14,7 +13,6 @@ function Home() {
         </div>
         <div className="w-screen h-auto">
           <Tabs/>
-        <Footer/>
         </div>
       </> 
     );
