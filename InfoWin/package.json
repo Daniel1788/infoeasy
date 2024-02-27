@@ -18,7 +18,6 @@
     "@mui/icons-material": "^5.15.10",
     "@mui/joy": "^5.0.0-beta.28",
     "@mui/material": "^5.15.10",
-    "@headlessui/react": "",
     "appwrite": "^13.0.1",
     "localforage": "^1.10.0",
     "match-sorter": "^6.3.4",
