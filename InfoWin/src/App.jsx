@@ -15,7 +15,7 @@ const router = createBrowserRouter(
       <Route path='operatori' element={<Operatori />} />
       <Route path='operatori/aritmetici' element={<Aritmetici/>} />
       <Route path='operatori/aritmetici/test' element={<Testaritm/>} />
-      <Route path='*' element={<div className='flex content-center justify-center text-3xl pt-20 pb-20 xl:h-5/6'><span className='text-red pr-5'>Error</span></div>} />
+      <Route path='/*' element={<div className='flex content-center justify-center text-3xl pt-20 pb-20 xl:h-5/6'><span className='text-red pr-5'>Error</span></div>} />
       <Route path='/login' element={<Login />}/>
       <Route path='/signup' element={<Signup />}/>
     </Route>
