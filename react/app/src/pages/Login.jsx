@@ -1,7 +1,0 @@
-export default function Operatori() {
-  return(
-    <>
-      <h1>Test login</h1>
-    </>
-  );
-}

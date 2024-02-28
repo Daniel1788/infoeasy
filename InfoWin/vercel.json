@@ -1,0 +1,10 @@
+{
+    "routes": [
+      { "src": "/", "dest": "/" },
+      { "src": "operatori", "dest": "/" },
+      { "src": "operatori/aritmetici", "dest": "/" },
+      { "src": "operatori/aritmetici/test", "dest": "/" },
+      { "src": "", "dest": "/" }
+    ]
+  }
+  
