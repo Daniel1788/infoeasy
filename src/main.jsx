@@ -15,7 +15,7 @@ root.render(
         redirect_uri: window.location.origin
       }}
     >
-    <div className='w-full bg-white h-screen'>
+    <div className='w-full bg-white dark:bg-black h-screen'>
       <App />
     </div>
     </Auth0Provider>

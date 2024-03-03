@@ -12,7 +12,18 @@ export default {
       current: 'currentColor',
       'black': '#191919',
       'white': '#f5f5f5',
-      'red': '#780000',
+      'red': {
+          101: "#780000",
+          100: "#e4cccc",
+          200: "#c99999",
+          300: "#ae6666",
+          400: "#933333",
+          500: "#780000",
+          600: "#600000",
+          700: "#480000",
+          800: "#300000",
+          900: "#180000"
+      },
       'darkred': '#2B0000',
       'lightred': '#FF7F87',
       'darkblue': '#003049',
@@ -20,9 +31,14 @@ export default {
       'bluemd2': '#1A4B66',
       'blue': '#669BBC',
       'lightblue': '#81ACC8',
+
     extend: {},
   },
-  darkMode: 'class',
-  plugins: [],
+  darkMode: 'selector',
+  plugins: {
+    'postcss-import': {},
+     autoprefixer: {},
+     tailwindcss: {},
+ }
 }
 }
