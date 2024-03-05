@@ -1,9 +1,9 @@
 import { Menu, Transition } from '@headlessui/react'
 import { Fragment } from 'react'
 import { ChevronDownIcon } from '@heroicons/react/20/solid'
-import { Avatar } from '@mui/joy'
 import LoginButton from './Login'
 import LogoutButton from './Logout'
+import ThemeSwitch from "./ThemeSwitch.jsx"
 
 export default function Example() {
   return (
@@ -11,7 +11,7 @@ export default function Example() {
       <Menu as="div" className="relative inline-block text-left">
         <div>
           <Menu.Button className="inline-flex w-full justify-center rounded-md bg-darkred px-4 py-0 text-sm font-medium text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-white/75">
-            <Avatar/>
+            Meniu
             <ChevronDownIcon
               className="mr-1 ml-1 mt-2 h-5 w-5 text-white hover:text-white"
               aria-hidden="true"
@@ -48,6 +48,16 @@ export default function Example() {
                                 active ? 'bg-red text-white' : 'text-white'
                             } group flex w-full items-center rounded-md px-2 py-2 text-sm`}>
                             <LogoutButton/>
+                        </button>
+                        )}
+                    </Menu.Item>
+                    <Menu.Item>
+                        {({ active }) => (
+                        <button
+                            className={`${
+                                active ? 'bg-red text-white' : 'text-white'
+                            } group flex w-full items-center rounded-md px-2 py-2 text-sm`}>
+                            <ThemeSwitch/>
                         </button>
                         )}
                     </Menu.Item>

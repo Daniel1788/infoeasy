@@ -2,6 +2,7 @@
 
 
 export default {
+  darkMode: "class",
   content: [
     "./index.html",
     "./src/**/*.{js,ts,jsx,tsx}",
@@ -13,7 +14,6 @@ export default {
       'black': '#191919',
       'white': '#f5f5f5',
       'red': {
-          101: "#780000",
           100: "#e4cccc",
           200: "#c99999",
           300: "#ae6666",
@@ -25,20 +25,25 @@ export default {
           900: "#180000"
       },
       'darkred': '#2B0000',
-      'lightred': '#FF7F87',
       'darkblue': '#003049',
-      'bluemd1': '#336683',
-      'bluemd2': '#1A4B66',
-      'blue': '#669BBC',
-      'lightblue': '#81ACC8',
+      'blue': {
+          100: "#d6e0e6",
+          200: "#adc2cd",
+          300: "#85a3b5",
+          400: "#5c859c",
+          500: "#336683",
+          600: "#295269",
+          700: "#1f3d4f",
+          800: "#142934",
+          900: "#0a141a"
+        },
 
     extend: {},
   },
-  darkMode: 'selector',
   plugins: {
     'postcss-import': {},
-     autoprefixer: {},
-     tailwindcss: {},
+     'autoprefixer': {},
+     'tailwindcss': {},
  }
 }
 }
