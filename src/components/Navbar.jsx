@@ -1,7 +1,6 @@
 import Avatar from "./Avatar.jsx";
 import {Logo} from "./Logo.jsx";
 import Navmenu from "./Navmenu.jsx";
-import ThemeSwitch from "./ThemeSwitch.jsx"
 
 export default function Navbar() {
 
@@ -13,7 +12,6 @@ export default function Navbar() {
         </div>
         <a href="/"><Logo color="white"></Logo></a>
         <Avatar/>
-        <ThemeSwitch/>
         </div>
     </>
   );
