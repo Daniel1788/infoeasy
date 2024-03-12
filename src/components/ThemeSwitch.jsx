@@ -5,9 +5,9 @@ import { FiMoon, FiSun } from 'react-icons/fi';
 import '../index.css'
 
 const DarkLightModeSwitch = () => {
-  const [darkMode, setDarkMode] = useState(
-    localStorage.getItem('darkMode') === 'true'
-  );
+  const storedDarkMode = localStorage.getItem('darkMode');
+  const initialDarkMode = storedDarkMode === 'true' || storedDarkMode === null ? true : false;
+  const [darkMode, setDarkMode] = useState(initialDarkMode);
 
   const handleModeChange = () => {
     const newMode = !darkMode;
@@ -17,9 +17,9 @@ const DarkLightModeSwitch = () => {
   };
 
   return (
-    <div className="flex items-center justify-center mt-2">
+    <div className="flex items-center justify-center mt-1">
       <label htmlFor="darkMode" className="flex items-center cursor-pointer">
-        <span className="mr-3">Dark Mode</span>
+        <span className="mr-3">Change theme</span>
         <div className="relative">
           <input
             type="checkbox"

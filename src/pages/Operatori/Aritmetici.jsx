@@ -17,7 +17,7 @@ function Aritmetici() {
                     <div className="xl:w-1/4 lg:w-1/2 md:w-full px-8 py-6 border-l-2 border-gray-200 border-opacity-60">
                         <h2 className="md:text-xl sm:text-xl  font-medium title-font mb-2">Operatorii aritmetici binari</h2>
                         <p className="leading-relaxed  mb-4">Semnificaţia acestor operatori este, în mare măsură cunoscută de la matematică.</p>
-                        <a className="text-white bg-bluemd2 rounded-md p-1 inline-flex items-center" href="#binari" > Afla mai multe
+                        <a className="text-white bg-blue-600 rounded-md p-1 inline-flex items-center" href="#binari" > Afla mai multe
                         <svg fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" className="w-4 h-4 ml-2" viewBox="0 0 24 24">
                             <path d="M5 12h14M12 5l7 7-7 7"></path>
                         </svg>
@@ -26,14 +26,14 @@ function Aritmetici() {
                     <div className="xl:w-1/4 lg:w-1/2 md:w-full px-8 py-6 border-l-2 border-gray-200 border-opacity-60">
                         <h2 className="md:text-xl sm:text-xl  font-medium title-font mb-2">Testează-ți cunoștințele</h2>
                         <p className="leading-relaxed  mb-4">Completează următoarele intrbari pentru a îți consolida informațiile noi învățate.</p>
-                        <a className="text-white bg-bluemd2 rounded-md p-1 inline-flex items-center" href="/operatori/aritmetici/test" >Test
+                        <a className="text-white bg-blue-600 rounded-md p-1 inline-flex items-center" href="/app/operatori/aritmetici/test" >Test
                         <svg fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" className="w-4 h-4 ml-2" viewBox="0 0 24 24">
                             <path d="M5 12h14M12 5l7 7-7 7"></path>
                         </svg>
                         </a>
                     </div>
                     </div>
-                    <button className="flex mx-auto mt-16 text-white bg-indigo-500 border-0 py-2 px-8 focus:outline-none hover:bg-indigo-600 rounded md:text-xl">Button</button>
+                    <button className="flex mx-auto mt-16 text-white bg-indigo-500 border-0 py-2 px-8 focus:outline-none rounded md:text-xl">Button</button>
                 </div>
             </section>
             <section id="binari" className="flex text-center items-center justify-center text-lg">

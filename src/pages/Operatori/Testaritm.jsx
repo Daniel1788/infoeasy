@@ -65,7 +65,7 @@ const PaginaTestare = () => {
           />
         ))}
         {testCompletat && (
-          <div className="text-green-500 font-semibold mt-4">Felicitări! Ai răspuns corect la toate întrebările!</div>
+          <div className="text-green-500 font-semibold mt-4 justify-center">Felicitări! Ai răspuns corect la toate întrebările!</div>
         )}
         <div className="absolute top-0 right-0 m-4 bg-green-500 text-white px-2 py-1 rounded">
           Puncte: {puncte}

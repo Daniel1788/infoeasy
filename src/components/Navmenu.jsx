@@ -34,7 +34,7 @@ export default function Example() {
                     } group flex w-full items-center rounded-md px-2 py-2 text-sm`}
                     
                     >
-                    <a href='/operatori'>Operatori si expresii</a>
+                    <a href='/app/operatori'>Operatori si expresii</a>
                   </button>
                 )}
               </Menu.Item>
