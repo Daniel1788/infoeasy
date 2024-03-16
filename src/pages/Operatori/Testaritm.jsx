@@ -1,77 +1,136 @@
-import { useState } from "react";
-import Intrebare from "../../components/Intrebare";
+import React, { useState } from 'react';
+import { Dialog, Transition } from '@headlessui/react';
 
-const PaginaTestare = () => {
-    const [puncte, setPuncte] = useState(0);
-    const [intrebari, setIntrebari] = useState([
-      {
-        intrebare: "Care este simbolul pentru operația de adunare?",
-        raspunsCorect: "+",
-        explicatie: "Adunarea se face cu simbolul +.",
-      },
-      {
-        intrebare: "Care este simbolul pentru operația de scădere?",
-        raspunsCorect: "-",
-        explicatie: "Scăderea se face cu simbolul -.",
-      },
-      {
-        intrebare: "Care este raspunsul pentru: 3*5?",
-        raspunsCorect: "15",
-        explicatie: "Înmulțind 3 cu 5 obtinem 15.",
-      },
-      {
-        intrebare: "Cum se numește operatorul /?",
-        raspunsCorect: "div",
-        explicatie: "Operatorul / se numește div.",
-      },
-      {
-        intrebare: "Care este rezultatul pentru 6/3?",
-        raspunsCorect: "2",
-        explicatie: "Împărțind 6 la 3 obținem 2.",
-      },
-      {
-        intrebare: "Cum se numește operatorul %?",
-        raspunsCorect: "mod",
-        explicatie: "Operatorul % se numește mod.",
-      },
-      {
-        intrebare: "Care este rezultatul pentru 10%4?",
-        raspunsCorect: "2",
-        explicatie: "10 împărțit la 4 obtinem restul 2.",
-      },
-    ]);
-    const [testCompletat, setTestCompletat] = useState(false);
-  
-    const handleRaspunsCorect = () => {
-      setPuncte(puncte + 10);
-      const newIntrebari = [...intrebari];
-      newIntrebari.shift();
-      setIntrebari(newIntrebari);
-      if (newIntrebari.length === 0) {
-        setTestCompletat(true);
-      }
-    };
-  
-    return (
-      <div className="container mx-auto py-8">
-        <h1 className="text-2xl font-semibold mb-4">Testare Operatori Aritmetici</h1>
-        {intrebari.map((intrebare, index) => (
-          <Intrebare
-            key={index}
-            intrebare={intrebare.intrebare}
-            raspunsCorect={intrebare.raspunsCorect}
-            explicatie={intrebare.explicatie}
-            onRaspunsCorect={handleRaspunsCorect}
-          />
-        ))}
-        {testCompletat && (
-          <div className="text-green-500 font-semibold mt-4 justify-center">Felicitări! Ai răspuns corect la toate întrebările!</div>
-        )}
-        <div className="absolute top-0 right-0 m-4 bg-green-500 text-white px-2 py-1 rounded">
-          Puncte: {puncte}
-        </div>
-      </div>
-    );
+
+const questions = [
+  {
+    id: 1,
+    question: "Care este simbolul pentru operația de adunare?",
+    options: ['+', '-', '*', '/'],
+    correctAnswer: '+',
+  },
+  {
+    id: 2,
+    question: 'Care este simbolul pentru operația de scădere?',
+    options: ['\\', '%', '-', '--'],
+    correctAnswer: '-',
+  },
+  {
+    id: 3,
+    question: 'Care este raspunsul pentru: 3*5?',
+    options: ['8', '0', '2', '15'],
+    correctAnswer: '15',
+  },
+  {
+    id: 4,
+    question: 'Cum se numește operatorul "/" ?',
+    options: ['slash', 'backslash', 'div', 'mod'],
+    correctAnswer: 'div',
+  },
+  {
+    id: 5,
+    question: 'Care este rezultatul pentru 6/3',
+    options: ['8', '0', '2', '15'],
+    correctAnswer: '2',
+  },
+  {
+    id: 6,
+    question: 'Cum se numește operatorul "%" ?',
+    options: ['slash', 'backslash', 'div', 'mod'],
+    correctAnswer: 'mod',
+  },
+];
+
+function Quiz() {
+  const [currentQuestion, setCurrentQuestion] = useState(0);
+  const [selectedAnswer, setSelectedAnswer] = useState('');
+  const [showResult, setShowResult] = useState(false);
+  const [score, setScore] = useState(0);
+
+  const handleAnswerSelect = (option) => {
+    setSelectedAnswer(option);
   };
-  
-  export default PaginaTestare;
+
+  const handleNextQuestion = () => {
+    if (selectedAnswer === questions[currentQuestion].correctAnswer) {
+      setScore(score + 1);
+    }
+
+    if (currentQuestion + 1 < questions.length) {
+      setSelectedAnswer('');
+      setCurrentQuestion(currentQuestion + 1);
+    } else {
+      setShowResult(true);
+    }
+  };
+
+  return (
+    <div className="min-h-screen flex items-center justify-center bg-gray-900 text-gray-200 dark:bg-gray-900 dark:text-white">
+    <div className="max-w-md w-full bg-gray-100 dark:bg-gray-800 p-8 rounded-md shadow-md">
+      <h1 className="text-xl font-bold mb-4">{questions[currentQuestion].question}</h1>
+      <div className="space-y-4">
+        {questions[currentQuestion].options.map((option, index) => (
+          <button
+            key={index}
+            className={`w-full p-3 rounded-md border ${
+              selectedAnswer === option
+                ? 'bg-blue-500 dark:bg-blue-600 text-white'
+                : 'bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-white'
+            }`}
+            onClick={() => handleAnswerSelect(option)}
+          >
+            {option}
+          </button>
+        ))}
+      </div>
+      <button
+        onClick={handleNextQuestion}
+        className="w-full mt-4 px-4 py-2 rounded-md bg-blue-500 dark:bg-blue-600 text-white font-bold"
+      >
+        {currentQuestion === questions.length - 1 ? 'Finish' : 'Next Question'}
+      </button>
+      <Transition show={showResult} as={React.Fragment}>
+        <Dialog onClose={() => setShowResult(false)}>
+          <Dialog.Overlay className="fixed inset-0 bg-black opacity-50" />
+          <Transition.Child
+            as={React.Fragment}
+            enter="transition ease-out duration-300"
+            enterFrom="opacity-0"
+            enterTo="opacity-100"
+            leave="transition ease-in duration-200"
+            leaveFrom="opacity-100"
+            leaveTo="opacity-0"
+          >
+            <div className="fixed inset-0 flex items-center justify-center">
+              <div className="bg-white dark:bg-gray-700 p-8 rounded-md shadow-md">
+                <Dialog.Title className="text-lg font-bold">
+                  Quiz Results
+                </Dialog.Title>
+                <div className="flex items-center justify-center mt-4">
+                  <p className="mr-2">You scored</p>
+                  <p className="text-xl font-bold">{score}/{questions.length}</p>
+                </div>
+                <div className="mt-4 flex justify-center">
+                  <button
+                    onClick={() => {
+                      setShowResult(false);
+                      setCurrentQuestion(0);
+                      setSelectedAnswer('');
+                      setScore(0);
+                    }}
+                    className="px-4 py-2 bg-blue-500 dark:bg-blue-600 text-white rounded-md"
+                  >
+                    Restart
+                  </button>
+                </div>
+              </div>
+            </div>
+          </Transition.Child>
+        </Dialog>
+      </Transition>
+    </div>
+  </div>
+  );
+}
+
+export default Quiz;
