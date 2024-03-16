@@ -87,7 +87,7 @@ function Quiz() {
         onClick={handleNextQuestion}
         className="w-full mt-4 px-4 py-2 rounded-md bg-blue-500 dark:bg-blue-600 text-white font-bold"
       >
-        {currentQuestion === questions.length - 1 ? 'Finish' : 'Next Question'}
+        {currentQuestion === questions.length - 1 ? 'Ai terminat' : 'Urmatoarea intrebare'}
       </button>
       <Transition show={showResult} as={React.Fragment}>
         <Dialog onClose={() => setShowResult(false)}>
@@ -104,10 +104,10 @@ function Quiz() {
             <div className="fixed inset-0 flex items-center justify-center">
               <div className="bg-white dark:bg-gray-700 p-8 rounded-md shadow-md">
                 <Dialog.Title className="text-lg font-bold">
-                  Quiz Results
+                  
                 </Dialog.Title>
                 <div className="flex items-center justify-center mt-4">
-                  <p className="mr-2">You scored</p>
+                  <p className="mr-2">Ai obtinut</p>
                   <p className="text-xl font-bold">{score}/{questions.length}</p>
                 </div>
                 <div className="mt-4 flex justify-center">
@@ -120,7 +120,7 @@ function Quiz() {
                     }}
                     className="px-4 py-2 bg-blue-500 dark:bg-blue-600 text-white rounded-md"
                   >
-                    Restart
+                    Reseteaza
                   </button>
                 </div>
               </div>
