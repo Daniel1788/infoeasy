@@ -9,6 +9,7 @@ import Login from './pages/Login'
 import Signup from './pages/Signup'
 import Atribuire from './pages/Operatori/Atribuire.jsx'
 import Quizaritm from './pages/Operatori/Testartrib.jsx'
+import { useEffect } from "react"
 
 const router = createBrowserRouter(
   createRoutesFromElements(
@@ -27,9 +28,29 @@ const router = createBrowserRouter(
 )
 
 function App() {
+  const googleTranslateElementInit = () => {
+    new window.google.translate.TranslateElement(
+      {
+        pageLanguage: "ro",
+        autoDisplay: true
+      },
+      "google_translate_element"
+    );
+  };
+  useEffect(() => {
+    var addScript = document.createElement("script");
+    addScript.setAttribute(
+      "src",
+      "//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"
+    );
+    document.body.appendChild(addScript);
+    window.googleTranslateElementInit = googleTranslateElementInit;
+  }, []);
+
 return (
     <>
       <RouterProvider router={router} />
+      <div id="google_translate_element" className='bg-white dark:bg-black'></div>
     </>
   );
 }

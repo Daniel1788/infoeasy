@@ -11,7 +11,7 @@ export default {
     colors: {
       transparent: 'transparent',
       current: 'currentColor',
-      'black': '#191919',
+      'black': '#0f0f0f',
       'white': '#f5f5f5',
       'red': {
           100: "#e4cccc",

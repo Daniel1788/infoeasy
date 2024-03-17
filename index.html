@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -16,5 +16,25 @@
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', function() {
+        // Check if darkMode key exists in local storage
+        if (localStorage.getItem('darkMode') !== null) {
+          // Get the value of the darkMode key
+          var darkModeValue = localStorage.getItem('darkMode');
+          
+          // Set HTML class based on darkMode value
+          if (darkModeValue === 'true') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+          
+          console.log('Value of darkMode:', darkModeValue);
+        } else {
+          localStorage.setItem('darkMode', 'dark');
+        }
+      });
+    </script>
   </body>
 </html>
