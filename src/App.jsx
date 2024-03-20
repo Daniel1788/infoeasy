@@ -32,7 +32,7 @@ function App() {
     new window.google.translate.TranslateElement(
       {
         pageLanguage: "ro",
-        autoDisplay: true
+        autoDisplay: false
       },
       "google_translate_element"
     );
@@ -50,7 +50,9 @@ function App() {
 return (
     <>
       <RouterProvider router={router} />
-      <div id="google_translate_element" className='bg-white dark:bg-black'></div>
+      <div className='flex flex-row-reverse bg-white dark:bg-black'>
+        <div id="google_translate_element"></div>
+      </div>
     </>
   );
 }

@@ -1,6 +1,22 @@
 # InfoWin
-### Invata informatica mai usor
 
-[![Netlify Status](https://api.netlify.com/api/v1/badges/74b6214d-58a9-4474-902e-3fb76318e344/deploy-status)](https://app.netlify.com/sites/infoeasy/deploys)
+> Un mod mai simplu si mai eficient in care poti invata informatica pentru bac
 
-#### Ilustrations: [https://undraw.co] - An open-source collection of ilustrations 
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-purple.svg)](https://www.gnu.org/licenses/gpl-3.0)
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=react,tailwindcss,html,css,js" alt=""/>
+  </a>
+</p>
+
+## Licenta
+
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-purple.svg)](https://www.gnu.org/licenses/gpl-3.0)
+[Licese text](License.md)
+
+        This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License.
+
+        This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+        You should have received a copy of the GNU General Public License along with this program. If not, see https://www.gnu.org/licenses/

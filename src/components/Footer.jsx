@@ -7,7 +7,7 @@ function App() {
             <footer className="text-black dark:text-white bg-white dark:bg-black body-font">
                 <div className="container px-5 py-8 mx-auto flex items-center sm:flex-row flex-col">
                     <a className="flex title-font font-medium items-center md:justify-start justify-center text-white">
-                        <Logo color="#600000" />
+                        <Logo color="#933333" />
                     </a>
                     <p className=" text-black dark:text-white sm:ml-4 sm:pl-4 sm:border-l-2 sm:border-black sm:py-2 sm:mt-0 mt-4">An open source project made with <span className="text-red-600 text-lg">&#9829;</span> and React by
                         <a href="https://gitlab.com/danielpos178" className="text-gray-500 ml-1" target="_blank" rel="noopener noreferrer">@danielpos178</a>
