@@ -25,7 +25,7 @@ export default function Operatori() {
             </div>
             <div className="xl:w-1/4 md:w-1/2 w-screen">
               <div className="bg-gray-100 p-6 rounded-lg ">
-                <div className="bg-gradient-to-tl from-blue-600 to-blue-500 h-40 text-white text-3xl flex items-center justify-center flex-wrap rounded-lg"><a href='/app/operatori/comparare'>Operatori de comparare</a></div>
+                <div className="bg-gradient-to-tl from-blue-600 to-blue-500 h-40 text-white text-3xl flex items-center justify-center flex-wrap rounded-lg"><a href='/app/operatori/relationali'>Operatori relaționali</a></div>
               </div>
             </div>
             <div className="xl:w-1/4 md:w-1/2 w-screen">
