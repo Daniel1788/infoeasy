@@ -18,8 +18,8 @@ const questions = [
   {
     id: 3,
     question: 'Care dintre următoarele este un exemplu corect de utilizare a operatorului de atribuire în pseudocod?',
-    options: ['variabila = 10;', '10 = variabila;', 'variabila -> 10;'],
-    correctAnswer: 'variabila -> 10;',
+    options: ['variabila = 10', '10 = variabila', 'variabila -> 10'],
+    correctAnswer: 'variabila -> 10',
   },
   {
     id: 4,

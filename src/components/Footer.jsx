@@ -5,6 +5,9 @@ function App() {
     return (
         <>
             <footer className="text-black dark:text-white bg-white dark:bg-black body-font">
+                <div className="flex justify-center">
+                    <hr className="w-2/3 align-middle mt-1"/>
+                </div>
                 <div className="container px-5 py-8 mx-auto flex items-center sm:flex-row flex-col">
                     <a className="flex title-font font-medium items-center md:justify-start justify-center text-white">
                         <Logo color="#933333" />

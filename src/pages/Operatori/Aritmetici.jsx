@@ -1,8 +1,8 @@
 function Aritmetici() {
   return (
     <>
-        <section className="text-darkblue body-font body-font bg-white min-h-screen pb-20">
-            <section className="text-darkblue body-font md:pb-20">
+        <section className="text-darkblue dark:text-blue-300 body-font body-font bg-white dark:bg-black min-h-screen pb-20">
+            <section className="text-darkblue dark:text-blue-300 body-font md:pb-20">
                 <div className="container px-5 py-24 mx-auto">
                     <div className="flex flex-col text-center w-full mb-20 md:pb-10">
                         <h2 className="text-xs tracking-widest font-medium title-font mb-1">Clasa a IX-a</h2>
@@ -33,11 +33,11 @@ function Aritmetici() {
                         </a>
                     </div>
                     </div>
-                    <button className="flex mx-auto mt-16 text-white bg-indigo-500 border-0 py-2 px-8 focus:outline-none rounded md:text-xl">Button</button>
+
                 </div>
             </section>
             <section id="binari" className="flex text-center items-center justify-center text-lg">
-                <div className="overflow-x-auto bg-white md:w-2/3">
+                <div className="overflow-x-auto bg-white dark:bg-black md:w-2/3">
                     <table className="min-w-full text-left text-md whitespace-nowrap">
                         <caption className="pb-5 text-sm">Tabel operatori aritmetici binari</caption>
                         <thead className="uppercase tracking-wider border-b-2 dark:border-blue">
@@ -57,31 +57,31 @@ function Aritmetici() {
                             </tr>
                         </thead>
                         <tbody>
-                            <tr className="border-b dark:border-blue hover:bg-neutral-100 dark:hover:bg-blue">
+                            <tr className="border-b dark:border-blue hover:bg-blue-300 dark:hover:bg-blue-800">
                                 <th scope="row" className="px-6 py-5"><b>+</b></th>
                                 <td className="px-6 py-5">plus</td>
                                 <td className="px-6 py-5">adunarea a două numere</td>
                                 <td className="px-6 py-5">1+2 (=2)</td>
                             </tr>
-                            <tr className="border-b dark:border-blue hover:bg-neutral-100 dark:hover:bg-blue">
+                            <tr className="border-b dark:border-blue hover:bg-blue-300 dark:hover:bg-blue-800">
                                 <th scope="row" className="px-6 py-5"><b>-</b></th>
                                 <td className="px-6 py-5">minus</td>
                                 <td className="px-6 py-5">diferența dintre două numere</td>
                                 <td className="px-6 py-5">3-2 (=1)</td>
                             </tr>
-                            <tr className="border-b dark:border-blue hover:bg-neutral-100 dark:hover:bg-blue">
+                            <tr className="border-b dark:border-blue hover:bg-blue-300 dark:hover:bg-blue-800">
                                 <th scope="row" className="px-6 py-5"><b>*</b></th>
                                 <td className="px-6 py-5">ori</td>
                                 <td className="px-6 py-5">înmulțirea a două numere</td>
                                 <td className="px-6 py-5">2*1 (=2)</td>
                             </tr>
-                            <tr className="border-b dark:border-blue hover:bg-neutral-100 dark:hover:bg-blue">
+                            <tr className="border-b dark:border-blue hover:bg-blue-300 dark:hover:bg-blue-800">
                                 <th scope="row" className="px-6 py-5"><b>/</b></th>
                                 <td className="px-6 py-5">div</td>
                                 <td className="px-6 py-5">câtul împărțirii a două numere</td>
                                 <td className="px-6 py-5">15/5 (=3)</td>
                             </tr>
-                            <tr className="border-b dark:border-blue hover:bg-neutral-100 dark:hover:bg-blue">
+                            <tr className="border-b dark:border-blue hover:bg-blue-300 dark:hover:bg-blue-800">
                                 <th scope="row" className="px-6 py-5"><b>%</b></th>
                                 <td className="px-6 py-5">modulo</td>
                                 <td className="px-6 py-5">restul împărțirii a două numere întregi</td>
