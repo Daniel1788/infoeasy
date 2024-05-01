@@ -37,7 +37,6 @@ export default {
           800: "#142934",
           900: "#0a141a"
         },
-
     extend: {},
   },
   plugins: {

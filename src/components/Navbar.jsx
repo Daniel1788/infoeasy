@@ -6,7 +6,7 @@ export default function Navbar() {
 
   return (
     <>
-        <div className="bg-darkred w-full flex justify-around h-14 content-center pt-2">
+        <div className="bg-darkred w-full flex justify-evenly h-14 content-center pt-2">
         <div>
         <Navmenu ></Navmenu>
         </div>
