@@ -28,14 +28,15 @@ export default function Example() {
             <div className="px-1 py-1 ">
               <Menu.Item>
                 {({ active }) => (
-                  <button
-                    className={`${
-                      active ? 'bg-red text-white' : 'text-white'
-                    } group flex w-full items-center rounded-md px-2 py-2 text-sm`}
-                    
-                    >
-                    <a href='/app/operatori'>Operatori si expresii</a>
-                  </button>
+                    <a href='/app/operatori'>
+                      <button
+                          className={`${
+                              active ? 'bg-red text-white' : 'text-white'
+                          } group flex w-full items-center rounded-md px-2 py-2 text-sm`}
+                      >
+                        Operatori si expresii
+                      </button>
+                    </a>
                 )}
               </Menu.Item>
               <Menu.Item>
@@ -75,12 +76,14 @@ export default function Example() {
             <div className="px-1 py-1">
               <Menu.Item>
                 {({ active }) => (
-                  <button
-                    className={`${
-                        active ? 'bg-red text-white' : 'text-white'
-                    } group flex w-full items-center rounded-md px-2 py-2 text-sm`}>
-                    Subiecte Bac
-                  </button>
+                    <a href="/app/bac">
+                      <button
+                          className={`${
+                              active ? 'bg-red text-white' : 'text-white'
+                          } group flex w-full items-center rounded-md px-2 py-2 text-sm`}>
+                        Subiecte Bacalaureat
+                      </button>
+                    </a>
                 )}
               </Menu.Item>
             </div>

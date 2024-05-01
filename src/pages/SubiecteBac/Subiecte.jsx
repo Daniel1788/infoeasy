@@ -8,30 +8,33 @@ export default function Subiecte() {
                 <div className="container px-5 py-24 mx-auto">
                     <div className="flex flex-wrap -m-4">
                         <div className="lg:w-1/4 md:w-1/2 p-4 w-full">
-                            <a className="block relative h-48 rounded overflow-hidden" href ='/app/bac/s24'>
-                                <div className="bg-gradient-to-tl from-blue-600 to-blue-500 w-full h-full text-white text-3xl flex items-center justify-center flex-wrap">
+                            <a className="block relative h-48 rounded overflow-hidden" href='/app/bac/s24'>
+                                <div
+                                    className="bg-gradient-to-tl from-blue-600 to-blue-500 w-full h-full text-white text-3xl flex items-center justify-center flex-wrap">
                                     <a href='/app/bac/s24'>2024</a>
                                 </div>
                             </a>
 
                         </div>
                         <div className="lg:w-1/4 md:w-1/2 p-4 w-full">
-                            <a className="block relative h-48 rounded overflow-hidden" href ='/app/bac/s23'>
-                                <div className="bg-gradient-to-tl from-blue-600 to-blue-500 w-full h-full text-white text-3xl flex items-center justify-center flex-wrap">
+                            <a className="block relative h-48 rounded overflow-hidden" href='/app/bac/s23'>
+                                <div
+                                    className="bg-gradient-to-tl from-blue-600 to-blue-500 w-full h-full text-white text-3xl flex items-center justify-center flex-wrap">
                                     <a href='/app/bac/s23'>2023</a>
                                 </div>
                             </a>
 
                         </div>
                         <div className="lg:w-1/4 md:w-1/2 p-4 w-full">
-                            <a className="block relative h-48 rounded overflow-hidden" href ='/app/bac/s22'>
-                                <div className="bg-gradient-to-tl from-blue-600 to-blue-500 w-full h-full text-white text-3xl flex items-center justify-center flex-wrap">
+                            <a className="block relative h-48 rounded overflow-hidden" href='/app/bac/s22'>
+                                <div
+                                    className="bg-gradient-to-tl from-blue-600 to-blue-500 w-full h-full text-white text-3xl flex items-center justify-center flex-wrap">
                                     <a href='/app/bac/s22'>2022</a>
                                 </div>
                             </a>
                         </div>
                         <div className="lg:w-1/4 md:w-1/2 p-4 w-full">
-                            <a className="block relative h-48 rounded overflow-hidden" href ='/app/bac/s21'>
+                            <a className="block relative h-48 rounded overflow-hidden" href='/app/bac/s21'>
                                 <div
                                     className="bg-gradient-to-tl from-blue-600 to-blue-500 w-full h-full text-white text-3xl flex items-center justify-center flex-wrap">
                                     <a href='/app/bac/s21'>2021</a>
@@ -39,30 +42,90 @@ export default function Subiecte() {
                             </a>
                         </div>
                         <div className="lg:w-1/4 md:w-1/2 p-4 w-full">
-                            <a className="block relative h-48 rounded overflow-hidden" href ='/app/bac/s20'>
-                                <div className="bg-gradient-to-tl from-blue-600 to-blue-500 w-full h-full text-white text-3xl flex items-center justify-center flex-wrap">
+                            <a className="block relative h-48 rounded overflow-hidden" href='/app/bac/s20'>
+                                <div
+                                    className="bg-gradient-to-tl from-blue-600 to-blue-500 w-full h-full text-white text-3xl flex items-center justify-center flex-wrap">
                                     <a href='/app/bac/s20'>2020</a>
                                 </div>
                             </a>
                         </div>
                         <div className="lg:w-1/4 md:w-1/2 p-4 w-full">
-                            <a className="block relative h-48 rounded overflow-hidden" href ='/app/bac/s19'>
-                                <div className="bg-gradient-to-tl from-blue-600 to-blue-500 w-full h-full text-white text-3xl flex items-center justify-center flex-wrap">
+                            <a className="block relative h-48 rounded overflow-hidden" href='/app/bac/s19'>
+                                <div
+                                    className="bg-gradient-to-tl from-blue-600 to-blue-500 w-full h-full text-white text-3xl flex items-center justify-center flex-wrap">
                                     <a href='/app/bac/s19'>2019</a>
                                 </div>
                             </a>
                         </div>
                         <div className="lg:w-1/4 md:w-1/2 p-4 w-full">
-                            <a className="block relative h-48 rounded overflow-hidden" href ='/app/bac/s18'>
-                                <div className="bg-gradient-to-tl from-blue-600 to-blue-500 w-full h-full text-white text-3xl flex items-center justify-center flex-wrap">
+                            <a className="block relative h-48 rounded overflow-hidden" href='/app/bac/s18'>
+                                <div
+                                    className="bg-gradient-to-tl from-blue-600 to-blue-500 w-full h-full text-white text-3xl flex items-center justify-center flex-wrap">
                                     <a href='/app/bac/s18'>2018</a>
                                 </div>
                             </a>
                         </div>
                         <div className="lg:w-1/4 md:w-1/2 p-4 w-full">
-                            <a className="block relative h-48 rounded overflow-hidden" href ='/app/bac/s17'>
-                                <div className="bg-gradient-to-tl from-blue-600 to-blue-500 w-full h-full text-white text-3xl flex items-center justify-center flex-wrap">
+                            <a className="block relative h-48 rounded overflow-hidden" href='/app/bac/s17'>
+                                <div
+                                    className="bg-gradient-to-tl from-blue-600 to-blue-500 w-full h-full text-white text-3xl flex items-center justify-center flex-wrap">
                                     <a href='/app/bac/s17'>2017</a>
+                                </div>
+                            </a>
+                        </div>
+                        <div className="lg:w-1/4 md:w-1/2 p-4 w-full">
+                            <a className="block relative h-48 rounded overflow-hidden" href='/app/bac/s16'>
+                                <div
+                                    className="bg-gradient-to-tl from-blue-600 to-blue-500 w-full h-full text-white text-3xl flex items-center justify-center flex-wrap">
+                                    <a href='/app/bac/s22'>2016</a>
+                                </div>
+                            </a>
+                        </div>
+                        <div className="lg:w-1/4 md:w-1/2 p-4 w-full">
+                            <a className="block relative h-48 rounded overflow-hidden" href='/app/bac/s15'>
+                                <div
+                                    className="bg-gradient-to-tl from-blue-600 to-blue-500 w-full h-full text-white text-3xl flex items-center justify-center flex-wrap">
+                                    <a href='/app/bac/s21'>2015</a>
+                                </div>
+                            </a>
+                        </div>
+                        <div className="lg:w-1/4 md:w-1/2 p-4 w-full">
+                            <a className="block relative h-48 rounded overflow-hidden" href='/app/bac/s14'>
+                                <div
+                                    className="bg-gradient-to-tl from-blue-600 to-blue-500 w-full h-full text-white text-3xl flex items-center justify-center flex-wrap">
+                                    <a href='/app/bac/s20'>2014</a>
+                                </div>
+                            </a>
+                        </div>
+                        <div className="lg:w-1/4 md:w-1/2 p-4 w-full">
+                            <a className="block relative h-48 rounded overflow-hidden" href='/app/bac/s13'>
+                                <div
+                                    className="bg-gradient-to-tl from-blue-600 to-blue-500 w-full h-full text-white text-3xl flex items-center justify-center flex-wrap">
+                                    <a href='/app/bac/s19'>2013</a>
+                                </div>
+                            </a>
+                        </div>
+                        <div className="lg:w-1/4 md:w-1/2 p-4 w-full">
+                            <a className="block relative h-48 rounded overflow-hidden" href='/app/bac/s12'>
+                                <div
+                                    className="bg-gradient-to-tl from-blue-600 to-blue-500 w-full h-full text-white text-3xl flex items-center justify-center flex-wrap">
+                                    <a href='/app/bac/s18'>2012</a>
+                                </div>
+                            </a>
+                        </div>
+                        <div className="lg:w-1/4 md:w-1/2 p-4 w-full">
+                            <a className="block relative h-48 rounded overflow-hidden" href='/app/bac/s11'>
+                                <div
+                                    className="bg-gradient-to-tl from-blue-600 to-blue-500 w-full h-full text-white text-3xl flex items-center justify-center flex-wrap">
+                                    <a href='/app/bac/s17'>2011</a>
+                                </div>
+                            </a>
+                        </div>
+                        <div className="lg:w-1/4 md:w-1/2 p-4 w-full">
+                            <a className="block relative h-48 rounded overflow-hidden" href='/app/bac/s10'>
+                                <div
+                                    className="bg-gradient-to-tl from-blue-600 to-blue-500 w-full h-full text-white text-3xl flex items-center justify-center flex-wrap">
+                                    <a href='/app/bac/s17'>2010</a>
                                 </div>
                             </a>
                         </div>
