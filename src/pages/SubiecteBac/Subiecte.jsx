@@ -1,10 +1,14 @@
 export default function Subiecte() {
     return(
         <>
-            <div className="flex flex-wrap flex-col justify-center content-center w-full bg-white dark:bg-black pt-10 sm:pt-16">
-                <h1 className="dark:text-blue-200 text-darkblue text-3xl sm:text-4xl p-5">Subiecte Bacalaureat</h1>
+            <div
+                className="flex flex-col text-center w-full mb-20 md:pb-10 dark:text-blue-200 text-darkblue pt-10 sm:pt-16">
+                <h1 className="sm:text-5xl text-3xl font-medium title-font mb-1 font-bold   ">Subiecte Bacalaureat</h1>
+                <h2 className="text-md tracking-widest font-medium title-font mb-4">-subiecte, bareme, modele-</h2>
+                <p className="lg:w-2/3 mx-auto leading-relaxed text-lg">Subiectele si baremele au fost preluate de pe website-urile <a href="https://rocnee.eu/" target="_blank" className="underline">rocnee.eu</a> și <a href="http://subiecte.edu.ro" target="_blank" className="underline">subiecte.edu.ro</a></p>
             </div>
-            <section className="text-darkblue dark:text-blue-300 body-font body-font bg-white dark:bg-black min-h-screen pb-20 pt-6 sm:pt-14">
+            <section
+                className="text-darkblue dark:text-blue-300 body-font body-font bg-white dark:bg-black min-h-screen pb-20 pt-6 sm:pt-14">
                 <div className="container px-5 py-24 mx-auto">
                     <div className="flex flex-wrap -m-4">
                         <div className="lg:w-1/4 md:w-1/2 p-4 w-full">

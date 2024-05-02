@@ -61,17 +61,7 @@ export default function Example() {
                   </button>
                 )}
               </Menu.Item>
-              <Menu.Item>
-                {({ active }) => (
-                  <button
-                    className={`${
-                        active ? 'bg-red text-white' : 'text-white'
-                    } group flex w-full items-center rounded-md px-2 py-2 text-sm`}>
- 
-                    C++ (clasele 10-11)
-                  </button>
-                )}
-              </Menu.Item>
+
             </div>
             <div className="px-1 py-1">
               <Menu.Item>
