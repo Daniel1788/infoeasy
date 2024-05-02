@@ -57,7 +57,7 @@ export default function Example() {
                     className={`${
                         active ? 'bg-red text-white' : 'text-white'
                     } group flex w-full items-center rounded-md px-2 py-2 text-sm`}>
-                    C++ (clasele 9-10)
+                    C++
                   </button>
                 )}
               </Menu.Item>
