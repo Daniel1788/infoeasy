@@ -3,7 +3,7 @@ export default function Subiecte() {
         <>
             <div
                 className="flex flex-col text-center w-full mb-20 md:pb-10 dark:text-blue-200 text-darkblue pt-10 sm:pt-16">
-                <h1 className="sm:text-5xl text-3xl font-medium title-font mb-1 font-bold   ">Subiecte Bacalaureat</h1>
+                <h1 className="sm:text-5xl text-3xl title-font mb-1 font-bold   ">Subiecte Bacalaureat</h1>
                 <h2 className="text-md tracking-widest font-medium title-font mb-4">-subiecte, bareme, modele-</h2>
                 <p className="lg:w-2/3 mx-auto leading-relaxed text-lg">Subiectele si baremele au fost preluate de pe website-urile <a href="https://rocnee.eu/" target="_blank" className="underline">rocnee.eu</a> și <a href="http://subiecte.edu.ro" target="_blank" className="underline">subiecte.edu.ro</a></p>
             </div>

@@ -5,7 +5,7 @@ export default function S12() {
                 className="flex flex-wrap flex-col justify-center content-center w-full bg-white dark:bg-black pt-10 sm:pt-16">
                 <h1 className="dark:text-blue-200 text-darkblue text-3xl sm:text-4xl pr-9 p-5">Subiecte Bacalaureat 2012</h1>
             </div>
-            <section className="px-14 pb-28">
+            <section className="px-14 pb-28 bg-white dark:bg-black">
                 <div
                     className="flex flex-wrap flex-col justify-center content-center w-full bg-white dark:bg-black pt-10 sm:pt-16 dark:text-blue-200 text-darkblue">
                     <ul className="list-none">

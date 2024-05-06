@@ -2,7 +2,9 @@ import React from 'react';
 import { createRoot } from 'react-dom/client';
 import { Auth0Provider } from '@auth0/auth0-react';
 import App from './App';
-import './index.css'
+import './index.css';
+import { SpeedInsights } from "@vercel/speed-insights/next";
+
 
 const root = createRoot(document.getElementById('root'));
 
@@ -19,5 +21,6 @@ root.render(
       <App />
     </div>
     </Auth0Provider>
+    <SpeedInsights/>
   </React.StrictMode>
 );
