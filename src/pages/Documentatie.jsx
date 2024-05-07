@@ -3,20 +3,22 @@ function Docs() {
     
     return (
        <>
-            <div className="flex flex-col text-center w-full dark:text-blue-200 text-darkblue pt-10 sm:pt-16 pb-10">
+            <div className="flex flex-col text-center w-full dark:text-blue-200 text-darkblue pt-10 sm:pt-16 pb-10 items-center">
                 <h1 className="sm:text-5xl text-3xl title-font mb-1 font-bold   ">Documentatia tehnica</h1>
-                <h2 className="text-md tracking-widest font-medium title-font mb-4">Poate fi gasita si pe Gitlab in fisierul <a target="_blank" className="underline" href="https://gitlab.com/danielpos178/InfoEasy/-/blob/8db265830c100e69d4ee72a7396a7c35f00679db/README.md">README.md</a></h2>
+                <h2 className="text-md tracking-widest font-medium title-font mb-4">-InfoEasy-</h2>
             </div>
-            <main className=" flex flex-row h-screen dark:text-blue-200 text-darkblue">
-            <div className=" w-1/5 h-full max-h-screen overflow-y-auto flex flex-col flex-grow bg-purple-50">
-                <div className="w-full h-96 bg-white dark:bg-black flex flex-row content-between">
-                    <div className="bg-red-500 p-5 min-w-80 flex flex-col text-center">
-                        test
+            <main className=" flex flex-row h-screen dark:text-blue-200 text-darkblue bg-white dark:bg-black">
+            <div className=" w-1/5 h-full max-h-screen overflow-y-auto md:flex flex-col flex-grow bg-purple-50 hidden">
+                <div className="h-full flex items-center px-5">
+                    <div className="w-full h-5/6 bg-white dark:bg-black flex flex-row content-between">
+                        <div className="bg-red-500 p-5 min-w-80 flex flex-col text-center">
+                            Sidebar
+                        </div>
                     </div>
                 </div>
             </div>
 
-            <div className=" w-4/5 dark:text-blue-200 text-darkblue max-h-screen overflow-y-auto pr-5 sm:pr-24 text-justify">
+            <div className=" md:w-4/5 dark:text-blue-200 text-darkblue max-h-screen overflow-y-auto pr-14 sm:pr-24 text-justify pl-14 ">
                 <p>
                     
 
