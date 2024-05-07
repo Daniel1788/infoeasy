@@ -43,6 +43,8 @@ export default {
     'postcss-import': {},
      'autoprefixer': {},
      'tailwindcss': {},
+     'flowbite/plugin' : {},
+
  }
 }
 }

@@ -12,10 +12,20 @@ export default function S12() {
                         <li className="text-2xl pb-10">
                             <ul className="list-disc">
                                 <li>
-                                    <a href=""> </a><br/>
+                                    <a href="https://gitlab.com/danielpos178/InfoEasy/-/raw/main/src/pages/SubiecteBac/12/E_d_Informatica_C_sp_MI_var_01_LRO.pdf?ref_type=heads&inline=false">Subiect sesiunea iunie-iulie</a><br/>
                                 </li>
                                 <li>
-                                    <a href=""> </a>
+                                    <a href="https://gitlab.com/danielpos178/InfoEasy/-/raw/main/src/pages/SubiecteBac/12/E_d_Informatica_sp_MI_bar_01_LRO.pdf?ref_type=heads&inline=false">Barem sesiunea iunie-iulie</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li className="text-2xl pb-10">
+                            <ul className="list-disc">
+                                <li>
+                                    <a href="https://gitlab.com/danielpos178/InfoEasy/-/raw/main/src/pages/SubiecteBac/12/E_d_Informatica_C_sp_MI_var_04_LRO.pdf?ref_type=heads&inline=false">Subiect sesiunea august</a><br/>
+                                </li>
+                                <li>
+                                    <a href="https://gitlab.com/danielpos178/InfoEasy/-/raw/main/src/pages/SubiecteBac/12/E_d_Informatica_sp_MI_bar_04_LRO.pdf?ref_type=heads&inline=false">Barem sesiunea august</a>
                                 </li>
                             </ul>
                         </li>

@@ -41,24 +41,28 @@ export default function Example() {
               </Menu.Item>
               <Menu.Item>
                 {({ active }) => (
+                  <a href='/app/pseudocod'>
                   <button
                     className={`${
                         active ? 'bg-red text-white' : 'text-white'
                     } group flex w-full items-center rounded-md px-2 py-2 text-sm`}>
                     Pseudocod
                   </button>
+                  </a>
                 )}
               </Menu.Item>
             </div>
             <div className="px-1 py-1">
               <Menu.Item>
                 {({ active }) => (
+                  <a href='/app/cpp'>
                   <button
                     className={`${
                         active ? 'bg-red text-white' : 'text-white'
                     } group flex w-full items-center rounded-md px-2 py-2 text-sm`}>
                     C++
                   </button>
+                  </a>
                 )}
               </Menu.Item>
 
@@ -80,12 +84,14 @@ export default function Example() {
             <div className="px-1 py-1">
             <Menu.Item>
                 {({ active }) => (
+                  <a href='/docs'>
                   <button
                     className={`${
                         active ? 'bg-red text-white' : 'text-white'
                     } group flex w-full items-center rounded-md px-2 py-2 text-sm`}>
                     Documentatie
                   </button>
+                  </a>
                 )}
               </Menu.Item>
             </div>

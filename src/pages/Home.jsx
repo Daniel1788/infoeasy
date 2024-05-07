@@ -11,7 +11,7 @@ function Home() {
             Invata informatica mai usor si in ritmul tau
           </h1>
         </div>
-        <div className="w-screen h-auto">
+        <div className="w-full h-auto">
           <Tabs/>
         </div>
       </> 
