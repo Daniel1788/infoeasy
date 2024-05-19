@@ -4,6 +4,13 @@
 
 ### **Continutul lectiilor a fost scris pe baza informatilor de pe pbinfo.ro si infoas.ro**
 
+## Screenshots
+* <img title="speed" alt="speed data" src="./src/assets/speed-ss.png">
+* <img title="files" alt="file struct" src="./src/assets/filestructure-ss.png">
+* <img title="files" alt="file struct" src="./src/assets/vscode-ss.png">
+* <img title="files" alt="file struct" src="./src/assets/tailwindcss-ss.png">
+
+
 
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-purple.svg)](https://www.gnu.org/licenses/gpl-3.0)
