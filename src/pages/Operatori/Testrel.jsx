@@ -5,33 +5,33 @@ import { Dialog, Transition } from '@headlessui/react';
 const questions = [
   {
     id: 1,
-    question: "Ce face operatorul de atribuire în pseudocod și C++",
-    options: ['Compară două valori', 'Atribuie o valoare unei variabile', 'Realizează o operație matematică'],
-    correctAnswer: 'Atribuie o valoare unei variabile',
+    question: "Ce face un operator relațional în pseudocod și C++?",
+    options: ['Atribuie o valoare unei variabile', 'Compară două valori', 'Realizează o operație matematică'],
+    correctAnswer: 'Compară două valori',
   },
   {
     id: 2,
-    question: 'Care este sintaxa corectă pentru un operator de atribuire în C++',
-    options: ['variabila -> valoare', 'variabila = valoare;', 'variabila := valoare;'],
-    correctAnswer: 'variabila = valoare;',
+    question: 'Care este sintaxa corectă pentru un operator relațional în C++?',
+    options: ['variabila = valoare', 'variabila == valoare', 'variabila := valoare'],
+    correctAnswer: 'variabila == valoare',
   },
   {
     id: 3,
-    question: 'Care dintre următoarele este un exemplu corect de utilizare a operatorului de atribuire în pseudocod?',
-    options: ['variabila = 10;', '10 = variabila;', 'variabila -> 10;'],
-    correctAnswer: 'variabila -> 10;',
+    question: 'Care dintre următoarele este un exemplu corect de utilizare a unui operator relațional în pseudocod?',
+    options: ['dacă variabila == 10 atunci', '10 = variabila', 'variabila -> 10'],
+    correctAnswer: 'dacă variabila == 10 atunci',
   },
   {
     id: 4,
-    question: 'Care este rolul operatorului de atribuire compus *=?',
-    options: ['Împarte o variabilă la o valoare și reatribuie rezultatul', 'Scade o valoare dintr-o variabilă și reatribuie rezultatul', 'Înmulțește o variabilă cu o valoare și reatribuie rezultatul', 'Acest operator nu exista'],
-    correctAnswer: 'Înmulțește o variabilă cu o valoare și reatribuie rezultatul',
+    question: 'Ce rol are operatorul relațional <=?',
+    options: ['Verifică dacă o variabilă este mai mare decât o valoare', 'Verifică dacă o variabilă este mai mică sau egală cu o valoare', 'Verifică dacă o variabilă este diferită de o valoare', 'Acest operator nu exista'],
+    correctAnswer: 'Verifică dacă o variabilă este mai mică sau egală cu o valoare',
   },
   {
     id: 5,
-    question: 'Ce efect are operatorul de atribuire = asupra valorii unei variabile?',
-    options: ['Modifică valoarea variabilei', 'Compară valoarea variabilei cu o altă valoare', 'Nu are niciun efect asupra valorii variabilei'],
-    correctAnswer: 'Modifică valoarea variabilei',
+    question: 'Ce efect are utilizarea operatorului relațional != asupra valorii unei variabile?',
+    options: ['Compară valoarea variabilei cu o altă valoare', 'Atribuie o valoare variabilei', 'Nu are niciun efect asupra valorii variabilei'],
+    correctAnswer: 'Compară valoarea variabilei cu o altă valoare',
   },
 ];
 

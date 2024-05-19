@@ -1,6 +1,10 @@
-# InfoWin
+# InfoEasy
 
 > Un mod mai simplu si mai eficient in care poti invata informatica pentru bac
+
+### **Continutul lectiilor a fost scris pe baza informatilor de pe pbinfo.ro si infoas.ro**
+
+
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-purple.svg)](https://www.gnu.org/licenses/gpl-3.0)
 

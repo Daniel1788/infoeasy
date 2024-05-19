@@ -5,33 +5,33 @@ import { Dialog, Transition } from '@headlessui/react';
 const questions = [
   {
     id: 1,
-    question: "Ce face operatorul de atribuire în pseudocod și C++",
-    options: ['Compară două valori', 'Atribuie o valoare unei variabile', 'Realizează o operație matematică'],
-    correctAnswer: 'Atribuie o valoare unei variabile',
+    question: "Ce face un operator logic în pseudocod și C++?",
+    options: ['Atribuie o valoare unei variabile', 'Realizează o comparație între două valori', 'Verifică condiții logice și returnează un rezultat'],
+    correctAnswer: 'Verifică condiții logice și returnează un rezultat',
   },
   {
     id: 2,
-    question: 'Care este sintaxa corectă pentru un operator de atribuire în C++',
-    options: ['variabila -> valoare', 'variabila = valoare;', 'variabila := valoare;'],
-    correctAnswer: 'variabila = valoare;',
+    question: 'Care este sintaxa corectă pentru operatorul logic "AND" în C++?',
+    options: ['&&', '||', '!'],
+    correctAnswer: '&&',
   },
   {
     id: 3,
-    question: 'Care dintre următoarele este un exemplu corect de utilizare a operatorului de atribuire în pseudocod?',
-    options: ['variabila = 10;', '10 = variabila;', 'variabila -> 10;'],
-    correctAnswer: 'variabila -> 10;',
+    question: 'Care dintre următoarele este un exemplu corect de utilizare a operatorului logic "OR" în pseudocod?',
+    options: ['dacă (variabila1 == 10) OR (variabila2 == 20)', '(variabila1 == 10) AND (variabila2 == 20)', 'variabila1 = variabila2'],
+    correctAnswer: 'dacă (variabila1 == 10) OR (variabila2 == 20)',
   },
   {
     id: 4,
-    question: 'Care este rolul operatorului de atribuire compus *=?',
-    options: ['Împarte o variabilă la o valoare și reatribuie rezultatul', 'Scade o valoare dintr-o variabilă și reatribuie rezultatul', 'Înmulțește o variabilă cu o valoare și reatribuie rezultatul', 'Acest operator nu exista'],
-    correctAnswer: 'Înmulțește o variabilă cu o valoare și reatribuie rezultatul',
+    question: 'Ce rol are operatorul logic "NOT"?',
+    options: ['Invertește valoarea unei variabile booleane', 'Adună două valori booleane', 'Compară două valori booleane'],
+    correctAnswer: 'Invertește valoarea unei variabile booleane',
   },
   {
     id: 5,
-    question: 'Ce efect are operatorul de atribuire = asupra valorii unei variabile?',
-    options: ['Modifică valoarea variabilei', 'Compară valoarea variabilei cu o altă valoare', 'Nu are niciun efect asupra valorii variabilei'],
-    correctAnswer: 'Modifică valoarea variabilei',
+    question: 'Ce efect are utilizarea operatorului logic "OR" asupra rezultatului unei expresii logice?',
+    options: ['Returnează adevărat dacă cel puțin una dintre condiții este adevărată', 'Returnează adevărat doar dacă ambele condiții sunt adevărate', 'Returnează fals indiferent de valoarea condițiilor'],
+    correctAnswer: 'Returnează adevărat dacă cel puțin una dintre condiții este adevărată',
   },
 ];
 

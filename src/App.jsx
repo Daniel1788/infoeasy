@@ -30,7 +30,9 @@ import S11 from "./pages/SubiecteBac/S11.jsx";
 import S10 from "./pages/SubiecteBac/S10.jsx";
 import Docs from './pages/Documentatie.jsx'
 import PE from './pages/Error.jsx'
-
+import CPPPage from './pages/Cpp.jsx'
+import Pseudocod from './pages/Pseudocod.jsx'
+import Pseudocodtest from './pages/Pseudocodtest.jsx'
 
 const router = createBrowserRouter(
   createRoutesFromElements(
@@ -63,6 +65,9 @@ const router = createBrowserRouter(
         <Route path='app/bac/s11' element={<S11/>} />
         <Route path='app/bac/s10' element={<S10/>} />
         <Route path='docs' element={<Docs/>} />
+        <Route path='app/cpp' element={<CPPPage/>} />
+        <Route path='app/pseudocod' element={<Pseudocod/>} />
+        <Route path='app/pseudocod/test' element={<Pseudocodtest/>} />
 
 
     </Route>
